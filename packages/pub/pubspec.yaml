@@ -1,7 +1,14 @@
 name: basement_flood_recovery
-description: Estimate basement flood pump-out hours, tear-out effort, and drying days from depth, area, and finish level.
+description: Estimate basement flood water volume, pump-out hours, tear-out labor, debris volume, and structural drying days from depth, area, and finish level.
 version: 1.0.0
 homepage: https://waterdamagetowson.com/service/flood-cleanup/
 repository: https://github.com/nbkdevs/basement-flood-recovery
+
 environment:
   sdk: ">=3.0.0 <4.0.0"
+
+executables:
+  basement_flood_recovery:
+
+dev_dependencies:
+  test: ^1.25.0

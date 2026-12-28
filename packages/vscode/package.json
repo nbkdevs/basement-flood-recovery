@@ -1,7 +1,7 @@
 {
   "name": "basement-flood-recovery",
   "displayName": "Basement Flood Recovery Estimator",
-  "description": "Estimate basement flood water volume, pump-out hours, tear-out labor, and structural drying days inside VS Code.",
+  "description": "Interactive VS Code panel to estimate basement flood water volume, pump-out hours, tear-out labor, and structural drying days.",
   "version": "1.0.0",
   "publisher": "nbkdevs",
   "license": "MIT",
@@ -9,30 +9,28 @@
   "homepage": "https://waterdamagetowson.com/service/flood-cleanup/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nbkdevs/basement-flood-recovery"
+    "url": "https://github.com/nbkdevs/basement-flood-recovery.git",
+    "directory": "packages/vscode"
   },
   "engines": {
-    "vscode": "^1.80.0"
+    "vscode": "^1.74.0"
   },
   "categories": [
     "Other"
   ],
-  "keywords": [
-    "basement",
-    "flood",
-    "recovery",
-    "drying"
-  ],
-  "activationEvents": [
-    "onCommand:basementRecovery.open"
-  ],
   "main": "./extension.js",
+  "activationEvents": [],
   "contributes": {
     "commands": [
       {
-        "command": "basementRecovery.open",
-        "title": "Basement Flood Recovery: Open Estimator"
+        "command": "basementFloodRecovery.open",
+        "title": "Open Basement Flood Recovery Estimator",
+        "category": "Flood Recovery"
       }
     ]
+  },
+  "scripts": {
+    "compile": "node --check extension.js && node --check lib/recovery.js",
+    "test": "node --test test/recovery.test.js"
   }
 }
