@@ -1,0 +1,11 @@
+[package]
+name = "basement-flood-recovery"
+version = "1.0.0"
+edition = "2021"
+description = "Estimate basement flood pump-out hours, tear-out effort, and drying days from depth, area, and finish level."
+license = "MIT"
+homepage = "https://waterdamagetowson.com/service/flood-cleanup/"
+repository = "https://github.com/nbkdevs/basement-flood-recovery"
+readme = "README.md"
+keywords = ["basement", "flood", "water-damage", "recovery", "calculator"]
+categories = ["command-line-utilities"]

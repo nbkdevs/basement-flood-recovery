@@ -1,0 +1,38 @@
+{
+  "name": "basement-flood-recovery",
+  "displayName": "Basement Flood Recovery Estimator",
+  "description": "Estimate basement flood water volume, pump-out hours, tear-out labor, and structural drying days inside VS Code.",
+  "version": "1.0.0",
+  "publisher": "nbkdevs",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://waterdamagetowson.com/service/flood-cleanup/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/basement-flood-recovery"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "basement",
+    "flood",
+    "recovery",
+    "drying"
+  ],
+  "activationEvents": [
+    "onCommand:basementRecovery.open"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "basementRecovery.open",
+        "title": "Basement Flood Recovery: Open Estimator"
+      }
+    ]
+  }
+}
